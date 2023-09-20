@@ -1,1 +1,2 @@
-Welcome to the your-tribe-profile-card wiki!
+Welkom op mijn wikipagina voor de opdracht 'maak een visitekaartje'. Ik ben hard bezig geweest met het opzetten van een visitekaartje in de vorm van een Nokia telefoon. Deze telefoon werkt 'echt' en je kan dus de knoppen indrukken om informatie over mij te lezen! De reden dat ik heb gekozen voor een Nokia telefoontje is omdat dit mijn eerste telefoon is. Ook ben ik ongeveer net zo oud als de telefoon, dus leek het mij wel toepasselijk!
+![pngtree-original-vector-cartoon-flowers-png-image_7143185](https://github.com/saschavanvliet/your-tribe-profile-card/assets/144007519/160e04dc-7bf2-4ad3-a9cb-d6e94ee05334)
