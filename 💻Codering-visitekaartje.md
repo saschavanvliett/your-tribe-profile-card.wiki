@@ -1,1 +1,0 @@
-Hier staat de codering van het visitekaartje
