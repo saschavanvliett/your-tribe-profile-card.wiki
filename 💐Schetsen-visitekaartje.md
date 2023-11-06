@@ -18,7 +18,3 @@ Vervolgens kregen we een workshop over visuele hierarchie. Er werd uitgelegd waa
 
 ![image0 (3)](https://github.com/saschavanvliet/your-tribe-profile-card/assets/144007519/55eb05d1-4a36-4be9-b291-aa2ab30759d5)
 
-# Breakdownschets
-In deze allerlaatste schets laat ik zien welke elementen in css staan en welke elementen in html. 
-
-
